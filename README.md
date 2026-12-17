@@ -24,6 +24,7 @@ Repositori mandiri untuk tugas individu mata kuliah **ACK3DAB3 — Aplikasi Sist
 │   ├── config.json                  # Konfigurasi RTL-to-GDSII LibreLane (Sky130a)
 │   ├── constraints.sdc              # SDC 50 MHz (CLOCK_PERIOD = 20.0 ns)
 │   └── signoff_sky130a/             # GDS, DRC, LVS, STA 9-corner, power, dan metrics
+├── Laporan_ecg_conv_pool_101032300131.pdf  # Laporan tugas individu final (PDF)
 └── scripts/
     ├── verify.sh                    # Skrip verifikasi & inspeksi (macOS/Linux/WSL2)
     └── verify.ps1                   # Skrip verifikasi & inspeksi (Windows PowerShell)
@@ -97,4 +98,4 @@ bash ./scripts/verify.sh all --no-pause --non-interactive
 
 Desain RTL asal (`src/ecg_conv_pool.sv`) dan verifikasi fungsional mandiri pada macOS (`arm64` — Icarus Verilog 13.0, Verilator 5.054, inspeksi *waveform* Surfer 0.7.0, serta inspeksi *layout* GDS pada KLayout 0.30.7) dikerjakan oleh **Firdaus Arif Ramadhani (`101032300131`)**. Pemaketan mandiri Verilog-2001, laporan kompilasi Quartus Prime Lite 25.1 di `fpga/reports/` (dijalankan pada mesin tim Windows x86_64 karena Quartus tidak mendukung macOS Apple Silicon), serta artefak *signoff* `librelane/signoff_sky130a/` diambil utuh tanpa modifikasi dari repositori tim [fxrdhan/ecg-1dcnn-asic](https://github.com/fxrdhan/ecg-1dcnn-asic).
 
-Laporan PDF final beserta tangkapan layar bukti verifikasi dikumpulkan secara terpisah dan tidak disertakan di repositori publik ini.
+Laporan PDF final disertakan pada [`Laporan_ecg_conv_pool_101032300131.pdf`](Laporan_ecg_conv_pool_101032300131.pdf), sedangkan berkas mentah tangkapan layar bukti verifikasi tetap disimpan terpisah secara lokal.

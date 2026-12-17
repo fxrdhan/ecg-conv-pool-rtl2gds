@@ -27,9 +27,10 @@ librelane/runs/
 Thumbs.db
 *.swp
 
-# Local reports and screenshots (submitted separately)
+# Local reports and screenshots (keep only final PDF)
 docs/
 *.html
 *.pdf
+!Laporan_ecg_conv_pool_101032300131.pdf
 *.docx
 *.png
